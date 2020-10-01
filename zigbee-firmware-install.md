@@ -48,3 +48,22 @@
 
 Папки BME280_driver и zstack-lib ссылаются сторонние проекты, поэтому их необходимо отдельно скачать и разложить по папочкам в основной проект.
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/linktopoj.png?raw=true)
+
+Теперь можно запускать IAR Embedded Workbench.
+Открываем проект пунктом меню Open workspace
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/openWorkspace.png?raw=true)
+
+Находим нашу папку со скаченным проектом, далее в папке CC2530DB находим файл проекта
+
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/projectFile.png?raw=true)
+
+Выбираем конфигурацию RouterEB и выполняем Rebuild All.
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/buildAll.png?raw=true)
+
+
+ииии у меня ошибки компиляции :)
+
+
+
+
+
