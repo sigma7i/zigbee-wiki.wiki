@@ -46,4 +46,5 @@
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/5.png)
 
-
+Папки BME280_driver и zstack-lib ссылаются сторонние проекты, поэтому их необходимо отдельно скачать и разложить по папочкам в основной проект.
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/linktopoj.png?raw=true)
