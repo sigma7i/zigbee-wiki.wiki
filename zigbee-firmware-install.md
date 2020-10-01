@@ -35,3 +35,7 @@
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/10python.png?raw=true)
 
 Если же нет, то [идем устанавливать python](https://www.python.org/)
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/8python%20install.png)
+Устанавливаем его. Обязательно необходимо проставить галочку "add python **** to path"
+
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/9install.png?raw=true)
