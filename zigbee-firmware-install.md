@@ -39,3 +39,9 @@
 Устанавливаем его. Обязательно необходимо проставить галочку "add python **** to path"
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/9install.png?raw=true)
+
+Скачиваем исходный код из репозитория, примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
+Будем идти по самому простому пути - скачаем zip архив. Для этого нажимаем зеленую кнопку "Code"
+и выбираем "Download ZIP"
+
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/5.png)
