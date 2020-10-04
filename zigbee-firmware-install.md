@@ -69,9 +69,10 @@
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/errors.png)
 
-** по поводу проекта BME280_driver и zstack-lib, так сделать или как то лучше по другому?**
+
 **Что у меня не так? Z-Stack 3.0.2 я не устанавливал, примеры и документации для обычного человека не нужно.**
 **с гитхаба стянул в C:\diyruz_rt-master\DIYRuZRT\CC2530DB**
+**по поводу проекта BME280_driver и zstack-lib, так сделать или как то лучше по другому?**
 
 
 
