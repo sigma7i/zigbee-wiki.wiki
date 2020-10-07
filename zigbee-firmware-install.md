@@ -79,6 +79,11 @@
 Нажимаем "Add new" вставляем скопированный ранее публичный ключ.
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/gitPuttyKey.png?raw=true)
 
+Устанавливаем прошивку [Z-Stack 3.0.2](https://www.ti.com/tool/Z-STACK) — это SDK для разработки прошивок.
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/zstack.png?raw=true)
+Отвечаем на каверзные вопросы, скачиваем.
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/zstack2.png?raw=true)
+
 
 
 Скачиваем исходный код из репозитория, примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
