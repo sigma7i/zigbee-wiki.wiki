@@ -80,20 +80,35 @@
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/gitPuttyKey.png?raw=true)
 
 Устанавливаем прошивку [Z-Stack 3.0.2](https://www.ti.com/tool/Z-STACK) — это SDK для разработки прошивок.
+
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/zstack.png?raw=true)
+
 Отвечаем на каверзные вопросы, скачиваем.
+
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/zstack2.png?raw=true)
 
-
+Устанавливаем, можно немного уменьшить путь до zstack: C:\Z-Stack 3.0.2\. Здесь вопросов быть не должно.
 
 Скачиваем исходный код из репозитория, примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
-Будем идти по самому простому пути - скачаем zip архив. Для этого нажимаем зеленую кнопку "Code"
-и выбираем "Download ZIP", скачиваем распаковываем.
+
+и выбираем Code, SSH и нажимаем на значок копировать в буфер обмена:
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/5.png)
 
-Папки BME280_driver и zstack-lib ссылаются сторонние проекты, поэтому их необходимо отдельно скачать и разложить по папочкам в основной проект.
-![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/linktopoj.png?raw=true)
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/gitHubCopy.png?raw=true)
+
+Заходим на компьютере в zstack: C:\Z-Stack 3.0.2\Projects\zstack\HomeAutomation (если вы не меняли путь то вначеле будет папка "Texas Instruments")
+
+правая кнопка мыши, "Git clone..."
+
+Адрес URL проставиться из буфера обмена, директория текущая, 
+обязательно галочка recursive эта поможет стянуть зависимости BME280_driver и zstack-lib
+
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/gitClone.png?raw=true)
+
+Экран успеха:
+
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/susesfuly.png?raw=true)
 
 Теперь можно запускать IAR Embedded Workbench.
 Открываем проект пунктом меню Open workspace
