@@ -64,7 +64,7 @@
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/TortoiseSetup.png?raw=true)
 
-Сразу можно сгенерировать ssh ключи:
+Сразу можно сгенерировать ssh ключи "Generate PuTTy key pair":
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/generate.png?raw=true)
 
