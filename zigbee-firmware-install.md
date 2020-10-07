@@ -46,7 +46,7 @@
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/9install.png?raw=true)
 
-Устанавливаем git и простой клиент для него.
+##Устанавливаем git и простой клиент для него.
 
 заходим и [скачиваем git](https://git-scm.com/)
 Устанавливаем, все галочки можно оставить по умолчанию.
@@ -89,7 +89,10 @@
 
 Устанавливаем, можно немного уменьшить путь до zstack: C:\Z-Stack 3.0.2\. Здесь вопросов быть не должно.
 
-Скачиваем исходный код из репозитория, примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/zstackPath.png?raw=true)
+
+##Скачиваем исходный код из репозитория
+ Примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
 
 и выбираем Code, SSH и нажимаем на значок копировать в буфер обмена:
 
