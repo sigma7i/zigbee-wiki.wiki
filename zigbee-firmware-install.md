@@ -125,14 +125,42 @@
 
 
 
-**ииии у меня ошибки компиляции :)**
+**ииии у меня опять ошибки компиляции :)**
 
-![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/errors.png)
+Вот сообщения:
+
+ 
+0  file(s) deleted. 
+Updating build tree... 
+chipcon_cstartup.s51 
+Error[4]: Unexpected end of file encountered 
+Error while running Assembler 
+ds18b20.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW98F4.tmp 1 
+Error while running C/C++ Compiler 
+OSAL_DIYRuZRT.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW98F5.tmp 1 
+Error while running C/C++ Compiler 
+zcl_DIYRuZRT.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW9905.tmp 1 
+Error while running C/C++ Compiler 
+OnBoard.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW98F3.tmp 1 
+Error while running C/C++ Compiler 
+zcl_ha.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW9917.tmp 1 
+Error while running C/C++ Compiler 
+zcl_DIYRuZRT_data.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW9916.tmp 1 
+Error while running C/C++ Compiler 
+ZMain.c  
+[Su007]: Unable to open the command file "C:\diyruz_rt-master\DIYRuZRT\CC2530DB\..\..\..\Tools\CC2530DB\f8wRouter.cfg" C:\Users\maxim\AppData\Local\Temp\EW9918.tmp 1 
+Error while running C/C++ Compiler 
+ 
+Total number of errors: 8 
+Total number of warnings: 0 
 
 
-**Что у меня не так? Z-Stack 3.0.2 я не устанавливал, примеры и документации для обычного человека не нужно.**
-**с гитхаба стянул в C:\diyruz_rt-master\DIYRuZRT\CC2530DB**
-**по поводу проекта BME280_driver и zstack-lib, так сделать или как то лучше по другому?**
 
 
 
