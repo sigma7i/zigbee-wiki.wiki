@@ -26,7 +26,7 @@
 
 и убрать галочку с установки Dongle drivers
 
-https://github.com/sigma7i/zigbee-wiki/blob/master/images/dongle%20drivers.png?raw=true
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/dongle%20drivers.png?raw=true)
 
 При попытки запуска проекта может быть такая ошибка:
 
