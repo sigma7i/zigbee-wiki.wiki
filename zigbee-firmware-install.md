@@ -65,6 +65,7 @@
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/TortoiseSetup.png?raw=true)
 
 Сразу можно сгенерировать ssh ключи:
+
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/generate.png?raw=true)
 
 Нажимаем generate, активно двигаем мышкой/нажимаем на клавиши(человек выступает в роли ГСЧ)
