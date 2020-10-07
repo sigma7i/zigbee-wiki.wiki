@@ -74,6 +74,13 @@
  
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/putty.png?raw=true)
 
+[Заходим в свой аккаунт git в раздел SSH keys](https://github.com/settings/keys)
+
+Нажимаем "Add new" вставляем скопированный ранее публичный ключ.
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/gitPuttyKey.png?raw=true)
+
+
+
 Скачиваем исходный код из репозитория, примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
 Будем идти по самому простому пути - скачаем zip архив. Для этого нажимаем зеленую кнопку "Code"
 и выбираем "Download ZIP", скачиваем распаковываем.
