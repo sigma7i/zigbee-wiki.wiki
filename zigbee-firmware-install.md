@@ -51,14 +51,27 @@
 заходим и [скачиваем git](https://git-scm.com/)
 Устанавливаем, все галочки можно оставить по умолчанию.
 
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/downloadGit.png?raw=true)
+
 заходим на сайт https://tortoisegit.org/
 Скачиваем программу в зависимости от разрядности системы(ну или просто выбирайте 32  bit,  никакой существенной роли не играет)
 По необходимости можно скачать русификацию. В этой инструкции делать это не буду.
+
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/getTortoise.png?raw=true)
+
 Устанавливаем tortoisegit, после установки ставим галочку "Run first start wizard"(обычно она по умолчанию стоит)
+По умолчанию пропишется путь к git.exe, либо нужно самому указать путь.
 
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/TortoiseSetup.png?raw=true)
 
-Скачиваем и [устанавливаем PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-нам понадобится PuTTYgen
+Сразу можно сгенерировать ssh ключи:
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/generate.png?raw=true)
+
+Нажимаем generate, активно двигаем мышкой/нажимаем на клавиши(человек выступает в роли ГСЧ)
+После генерации сохраняем приватный ключ  "Save private key", 
+публичный ключ(на рисунке он начинается "ssh-rsa AA..."), копируем в буфер обмена (можно так же сохранить его сохранить по необходимости "Save public key")
+ 
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/putty.png?raw=true)
 
 Скачиваем исходный код из репозитория, примером будет служить [Датчик CO2 Zigbee](https://github.com/diyruz/AirSense)
 Будем идти по самому простому пути - скачаем zip архив. Для этого нажимаем зеленую кнопку "Code"
