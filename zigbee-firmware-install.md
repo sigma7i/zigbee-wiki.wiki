@@ -20,11 +20,14 @@
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/2.png?raw=true)
 
-Возможно появится такое окно:
+При установке iar надо выбрать режим custom:
 
-![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/3.png?raw=true)
+![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/custom.png?raw=true)
 
-Это предупреждение, что необходимо вытащить все usb программаторы, чтобы установка прошла успешно.
+и убрать галочку с установки Dongle drivers
+
+https://github.com/sigma7i/zigbee-wiki/blob/master/images/dongle%20drivers.png?raw=true
+
 При попытки запуска проекта может быть такая ошибка:
 
 ![](https://github.com/sigma7i/zigbee-wiki/blob/master/images/7python.png?raw=true)
